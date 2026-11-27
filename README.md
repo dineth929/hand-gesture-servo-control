@@ -19,6 +19,9 @@ Control a servo motor with your hand. A webcam tracks your hand with [MediaPipe]
 
 Only the upper half-sweep (Left → Up → Right) is mapped to the servo. Angles past 180° (hand pointing downward) are held at 180°.
 
+## Demo
+https://youtu.be/lfehpekVjjs
+
 ## Project structure
 
 ```
